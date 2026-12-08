@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rainwaterResources>
+  <resource>
+    <title>Rainwater harvesting basics</title>
+    <category>Guide</category>
+    <description>Overview of collection, filtration and safe storage.</description>
+  </resource>
+  <resource>
+    <title>Average rainfall by region</title>
+    <category>Data</category>
+    <description>Use local annual rainfall measurements for a precise estimate.</description>
+  </resource>
+  <resource>
+    <title>Tank sizing worksheet</title>
+    <category>Worksheet</category>
+    <description>Estimate storage capacity for household or garden use.</description>
+  </resource>
+</rainwaterResources>
